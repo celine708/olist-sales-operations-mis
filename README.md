@@ -12,7 +12,7 @@ A business reporting project built on the Olist Brazilian e-commerce dataset. I 
 MySQL 8 (SQL), Power BI Desktop (DAX and visuals)
 
 ## Data
-Brazilian E-Commerce Public Dataset by Olist, from Kaggle: PASTE THE KAGGLE LINK HERE. About 100,000 orders from 2016 to 2018. I used 7 tables: orders, order items, payments, customers, products, sellers and category translations. All amounts are in Brazilian reais (R$).
+Brazilian E-Commerce Public Dataset by Olist, from Kaggle: https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce. About 100,000 orders from 2016 to 2018. I used 7 tables: orders, order items, payments, customers, products, sellers and category translations. All amounts are in Brazilian reais (R$).
 
 ## What I did
 1. **Database:** designed 7 tables with primary and foreign keys and loaded the CSV files into MySQL.
