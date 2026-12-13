@@ -72,8 +72,11 @@ The full write-up is in [findings.md.docx](findings.md.docx).
 
 ## Dashboard
 ![Overview](1_overview.png)
+
 ![Sellers and regions](2_sellers_regions.png)
+
 ![Delivery](3_delivery.png)
+
 The Power BI file (.pbix) is available on request.
 
 ## How to run it
@@ -88,4 +91,4 @@ The Power BI file (.pbix) is available on request.
 - The last months of 2018 are incomplete, so recent delivery times may look better than they are.
 
 ## Author
-celine Hashem | celinehashem1020@gmail.com
+Celine Hashem
