@@ -74,11 +74,12 @@ The full write-up is in [findings.md.docx](findings.md.docx).
 ![Overview](1_overview.png)
 ![Sellers and regions](2_sellers_regions.png)
 ![Delivery](3_delivery.png)
+The Power BI file (.pbix) is available on request.
 
 ## How to run it
 1. Download the data from Kaggle and put the CSV files in a folder.
 2. Run the SQL files 01 to 10 in order. In file 02, change the folder path to where your CSV files are.
-3. Open Olist_MIS_Dashboard.pbix in Power BI Desktop and point it to your local MySQL database called olist_mis.
+3. In Power BI Desktop, connect to your local MySQL database called olist_mis and load the six views starting with vw_pbi_ (created by file 10).
 
 ## Limitations
 - There is no cost data, so I could not look at profit.
